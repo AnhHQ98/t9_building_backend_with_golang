@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Duc",
+    "email": "phunggiaduc@example.com",
+    "password": "$2a$10$KWMr/l7VH515hO6RSqqYKezF3fc.T12CIh0WIY/v/dhdKpWVsUIDW",
+    "provider": "local",
+    "providerId": ""
+  },
+  {
+    "id": 2,
+    "name": "Dang Huu Phuoc",
+    "email": "danghuuphuoc@gmail.com",
+    "password": "$2a$10$lTE63TQx2trXtdJNpWQus.kAlHRUvkth3S3H4Q0CrrleF8ktn8.CK",
+    "provider": "local",
+    "providerId": ""
+  },
+  {
+    "id": 3,
+    "name": "Q Anh",
+    "email": "quanganh1@gmail.com",
+    "password": "$2a$10$wJnPo0hL5kaV8f.aKwIeI.EQBpPbxTDGTnEYVhSLuYFMscduQ29IK",
+    "provider": "local",
+    "providerId": ""
+  },
+  {
+    "id": 4,
+    "name": "QAnh2",
+    "email": "quanganh2@gmail.com",
+    "password": "$2a$10$1bXOh3TVBmkq7mdAjDMiTOlrjWGmKnDMswk9BOwA5lgpcClgLQuRm",
+    "provider": "local",
+    "providerId": ""
+  }
+]
